@@ -1,0 +1,25 @@
+# Python env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# SUMO-RL source (cloned, not committed — but see note below)
+third_party/sumo-rl/
+
+# Outputs & checkpoints (large, regenerable)
+outputs/*.csv
+outputs/*.png
+outputs/*.pdf
+checkpoints/
+runs/
+*.log
+
+# But KEEP the human-readable notes and small artifacts
+!outputs/*.md
+!outputs/*.json
+
+# Editor/OS
+.vscode/
+.DS_Store
+Thumbs.db
