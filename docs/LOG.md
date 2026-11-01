@@ -16,7 +16,9 @@
 - Full import test passed: torch, sumo_rl, gymnasium, pettingzoo, traci
 - requirements-local.txt frozen with versions + pinned commits
 - First commit
-
+- Random-action smoke test passed: 16 agents, obs (33,), action Discrete(8), 60 steps/episode
+- Interface contract captured in docs/interfaces.md
+- Artifacts: src/run_random_baseline.py, outputs/day1_random_baseline.csv, outputs/day1_sumo_gui.png
 ### Issues encountered & resolved
 - `.venv` created against wrong Python (3.13) in an earlier attempt → recreated with py -3.10
 - gymnasium 1.x crashed on import (typing generics on Py3.10) → pinned to 0.2x
@@ -25,3 +27,4 @@
 - src/run_random_baseline.py — random-action SUMO-RL smoke test on 4x4 RESCO grid
 - Save CSV + GUI screenshot to outputs/
 - Confirm PettingZoo agent count and observation shape
+
